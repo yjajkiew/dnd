@@ -39,7 +39,7 @@ Oui ([Source](https://www.sageadvice.eu/lucky-death-saving-throw/))
 
 ## Peut-on copier un sort depuis un parchemin dans son grimoire ?
 
-Oui, le parchemin est alors détruis ([Source]([https://www.sageadvice.eu/lucky-death-saving-throw/](https://www.sageadvice.eu/copy-a-spell-into-a-spellbook/)))
+Oui, le parchemin est alors détruis ([Source](https://www.sageadvice.eu/copy-a-spell-into-a-spellbook/))
 
 ## Métal brûlant : si je porte une armure de plates et que je réussis le jet de sauvegarde, est-ce que j’ai quand même un désavantage ?
 
@@ -52,7 +52,7 @@ D'après les [règles 5e DRS](https://5e-drs.fr/armures/#enfiler-et-retirer-une-
 
 ## Un familier ne parle pas le commun, comment peut-il communiquer avec son maître ?
 
-Vous pouvez autoriser/permettre à un familier de communiquer télépathiquement des concepts simples à son maître. ([Source]([https://www.sageadvice.eu/lucky-death-saving-throw/](https://www.sageadvice.eu/owl-familiar-spying/)))
+Vous pouvez autoriser/permettre à un familier de communiquer télépathiquement des concepts simples à son maître. ([Source](https://www.sageadvice.eu/owl-familiar-spying/))
 
 ## Exemples de gestion de la vie pour les druides en forme sauvage
 
