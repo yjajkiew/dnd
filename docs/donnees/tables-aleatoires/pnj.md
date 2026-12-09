@@ -126,7 +126,7 @@ redirect_from:
 
 ## 100 PNJ à rencontrer sur la route
 
-**Source :** [DnD Speak]([https://lance1d20.wordpress.com/2022/01/07/generateur-rencontres-urbaines-medieval-fantastique/](https://www.dndspeak.com/2020/08/13/100-travelers-you-meet-on-the-road/)){:target="_blank"}
+**Source :** [DnD Speak](https://www.dndspeak.com/2020/08/13/100-travelers-you-meet-on-the-road/){:target="_blank"}
 
 | d100 | Rencontre avec des PNJ |
 |------|--------|
